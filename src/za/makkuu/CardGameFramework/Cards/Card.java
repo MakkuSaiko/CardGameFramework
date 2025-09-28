@@ -4,5 +4,4 @@ import za.makkuu.CardGameFramework.Exceptions.CardValueOutOfRange;
 
 public class Card{
 
-
 }

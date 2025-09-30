@@ -1,6 +1,8 @@
-package za.makkuu.CardGameFramework.Cards;
+package za.makkuu.CardGameFramework.Cards.PlayingCards;
 
-public class ValuedCard extends Card{
+import za.makkuu.CardGameFramework.Cards.Card;
+
+public class ValuedCard extends Card {
 
     protected final Suit suit;
 

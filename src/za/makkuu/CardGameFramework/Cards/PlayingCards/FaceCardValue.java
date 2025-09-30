@@ -1,4 +1,4 @@
-package za.makkuu.CardGameFramework.Cards;
+package za.makkuu.CardGameFramework.Cards.PlayingCards;
 
 public enum FaceCardValue {
     JACK,

@@ -18,4 +18,15 @@ class DeckTest {
 //            );
         }
     }
+
+    @Test
+    public void testDecKCutting()
+    {
+
+        Deck deck = new Deck(true);
+        System.out.println(deck.toString());
+        deck.cutDeckHalf();
+        System.out.println(deck.toString());
+    }
+
 }
